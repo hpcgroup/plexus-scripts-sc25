@@ -4,10 +4,10 @@ RED='\033[0;31m'
 GREEN='\033[0;32m'
 NC='\033[0m' # No Color
 
-WRKSPC=$SCRATCH
+WRKSPC=$(pwd)/..
 # everything will be installed in $WRKSPC
 
-ENV_NAME="my-venv"
+ENV_NAME="plexus-env"
 # this is the name of your python venv, change if needed
 
 cd $WRKSPC
